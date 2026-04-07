@@ -1,0 +1,79 @@
+.paginationContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5em;
+}
+
+.pageButton{
+   display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 0.875rem;
+  color: #4b5563;
+  transition: all 0.2s;
+  height: 20px;
+  width: 20px;
+  border-radius: 50%;
+}
+.navButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 0.875rem;
+  color: #4b5563;
+  transition: all 0.2s;
+  height: 2em;
+  border-radius: 0.375em;
+}
+
+.pageButton:hover:not(.active) {
+  background-color: #f3f4f6;
+  color: #111827;
+  height: 20px;
+  width: 20px;
+  border-radius: 50%;
+}
+
+.active {
+  background-color: #5a4bff;
+  color: #ffffff;
+  height: 20px;
+  width: 20px;
+  border-radius: 50%;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.navButton {
+  padding: 0 0.85em;
+  gap: 0.3em;
+  color: #6b7280;
+}
+
+.navButton:hover:not(:disabled) {
+  color: #5a4bff;
+  background-color: #f5f3ff;
+}
+
+.navButton:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+  color: #9ca3af;
+}
+
+.dots {
+  color: #6b7280;
+  padding: 0 0.25em;
+}
+
+.arrowIcon {
+  width: 1.2em;
+  height: 1.2em;
+}
